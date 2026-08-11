@@ -3,6 +3,7 @@ import { useStore } from './store';
 import { Home } from './pages/Home';
 import { StopPage } from './pages/StopPage';
 import { InfoPage } from './pages/InfoPage';
+import { AboutImages } from './pages/AboutImages';
 import { CropsPage } from './pages/CropsPage';
 import { InstallHint } from './components/InstallHint';
 import styles from './App.module.css';
@@ -47,6 +48,8 @@ export function App() {
     page = <StopPage id={Number(stopMatch[1])} navigate={navigate} />;
   } else if (infoMatch) {
     page = <InfoPage id={infoMatch[1]} />;
+  } else if (path === '/about-images') {
+    page = <AboutImages />;
   } else if (path === '/crops') {
     page = <CropsPage />;
   } else {

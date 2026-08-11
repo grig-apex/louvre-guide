@@ -1,0 +1,18 @@
+.figure {
+  margin: 16px 0;
+}
+
+.img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background: var(--bg-sunken);
+}
+
+.cap {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  color: var(--text-faint);
+  text-align: right;
+}

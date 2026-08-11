@@ -23,10 +23,11 @@ export type HorizonLines = {
 };
 
 export type ImageRef = {
-  src: string; // path under /images (Phase 2)
+  src: string; // path under /images, e.g. '/images/nike.webp'
   alt: string;
-  credit?: string; // shown on the "About images" screen
-  eager?: boolean; // loading="eager" for the first stops
+  w: number; // intrinsic width of the webp (for aspect-ratio / no layout shift)
+  h: number; // intrinsic height
+  eager?: boolean; // loading="eager" for the first two stops
 };
 
 export type QuestTask = {

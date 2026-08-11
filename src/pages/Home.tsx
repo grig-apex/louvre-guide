@@ -66,6 +66,9 @@ export function Home({ navigate }: { navigate: (to: string) => void }) {
             {s.title}
           </button>
         ))}
+        <button className={styles.infoBtn} onClick={() => navigate('/about-images')}>
+          Об изображениях
+        </button>
       </div>
 
       {mode === 'quest' && (

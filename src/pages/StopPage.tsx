@@ -3,6 +3,7 @@ import { useStore } from '../store';
 import { Transition } from '../components/Transition';
 import { Prose } from '../components/Markup';
 import { QuestTaskView } from '../components/QuestTaskView';
+import { ImageFigure } from '../components/ImageFigure';
 import styles from './StopPage.module.css';
 
 export function StopPage({
@@ -43,6 +44,14 @@ export function StopPage({
       </header>
 
       {stop.transition && <Transition text={stop.transition} />}
+
+      {stop.images && stop.images.length > 0 && (
+        <section>
+          {stop.images.map((img) => (
+            <ImageFigure key={img.src} image={img} />
+          ))}
+        </section>
+      )}
 
       {mode === 'adult' ? (
         <section className={styles.body}>
