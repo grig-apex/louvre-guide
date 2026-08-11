@@ -1,0 +1,105 @@
+/* Dark theme only. Near-black background, off-white text (#e8e8e8) so it does
+   not glare in a dark gallery at minimum screen brightness. System font stack —
+   no web fonts (that would be a network request). */
+
+:root {
+  --bg: #0a0a0a;
+  --bg-raised: #171717;
+  --bg-sunken: #050505;
+  --text: #e8e8e8;
+  --text-dim: #a3a3a3;
+  --text-faint: #737373;
+  --accent: #c8a86b; /* muted museum gold */
+  --accent-dim: #7a6636;
+  --transition-bg: #1c1a12;
+  --transition-border: #6b5a2e;
+  --line: #2a2a2a;
+  --good: #6bbf6b;
+  --danger: #c96a5f;
+
+  --tap: 44px; /* minimum interactive size */
+  --maxw: 720px;
+
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--bg);
+}
+
+body {
+  overscroll-behavior-y: none;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  margin: 0 0 0.5em;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 1.7rem;
+}
+h2 {
+  font-size: 1.35rem;
+}
+h3 {
+  font-size: 1.15rem;
+}
+
+p {
+  margin: 0 0 0.85em;
+}
+
+a {
+  color: var(--accent);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* No screen-transition animations, per brief. Respect reduced-motion anyway. */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.container {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 16px calc(32px + env(safe-area-inset-bottom));
+}
+
+/* Inline emphasis rendered from **bold** / *italic* markers. */
+em {
+  color: var(--text-dim);
+  font-style: italic;
+}
+strong {
+  color: var(--text);
+  font-weight: 700;
+}

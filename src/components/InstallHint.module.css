@@ -1,0 +1,54 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0;
+}
+
+.sheet {
+  width: 100%;
+  max-width: var(--maxw);
+  background: var(--bg-raised);
+  border-top: 2px solid var(--accent-dim);
+  border-radius: 16px 16px 0 0;
+  padding: 22px 20px calc(22px + env(safe-area-inset-bottom));
+}
+
+.title {
+  font-size: 1.35rem;
+  margin-bottom: 8px;
+}
+
+.lede {
+  color: var(--text-dim);
+  margin-bottom: 14px;
+}
+
+.steps {
+  margin: 0 0 20px;
+  padding-left: 1.3em;
+}
+
+.steps li {
+  margin-bottom: 12px;
+}
+
+.steps b {
+  color: var(--accent);
+}
+
+.ok {
+  width: 100%;
+  min-height: var(--tap);
+  padding: 12px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0a0a0a;
+  background: var(--accent);
+  border: none;
+  border-radius: 10px;
+}

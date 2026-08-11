@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0a0a0a"/>
+  <!-- Louvre pyramid: a gold triangle with base line -->
+  <line x1="120" y1="372" x2="392" y2="372" stroke="#c8a86b" stroke-width="14" stroke-linecap="round"/>
+  <path d="M256 150 L400 372 L112 372 Z" fill="none" stroke="#c8a86b" stroke-width="18" stroke-linejoin="round"/>
+  <line x1="256" y1="150" x2="256" y2="372" stroke="#7a6636" stroke-width="10"/>
+  <line x1="188" y1="261" x2="324" y2="261" stroke="#7a6636" stroke-width="10"/>
+</svg>
