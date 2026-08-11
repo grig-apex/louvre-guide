@@ -84,6 +84,21 @@
   font-weight: 800;
 }
 
+.crop {
+  margin: 12px 0 0;
+}
+
+.crop:first-child {
+  margin-top: 4px;
+}
+
+.cropCap {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: var(--text-dim);
+  text-align: center;
+}
+
 .fact {
   background: var(--bg-sunken);
   border: 1px dashed var(--line);

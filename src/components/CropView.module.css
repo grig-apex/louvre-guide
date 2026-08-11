@@ -1,0 +1,17 @@
+.box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--bg-sunken);
+}
+
+.img {
+  position: absolute;
+  max-width: none; /* override any responsive img rule */
+  width: calc(var(--zoom) * 100%);
+  height: auto;
+  left: calc((0.5 - var(--x) * var(--zoom)) * 100%);
+  top: calc((0.5 - var(--y) * var(--zoom) * var(--r)) * 100%);
+}

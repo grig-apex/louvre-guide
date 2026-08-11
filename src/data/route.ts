@@ -1,4 +1,5 @@
 import type { Stop, Rank, InfoScreen, ImageRef } from './types';
+import { monaLisaHorizon } from './crops';
 
 // All texts below are transcribed verbatim from louvre-guide-content.md.
 // Do not rewrite or "improve" them. **bold** / *italic* markers are preserved
@@ -76,11 +77,13 @@ export const stops: Stop[] = [
         points: 15,
         answer:
           'Слева он ниже, чем справа. Мозг сводит две несводимые перспективы — и лицо начинает «дышать».',
+        horizonLines: monaLisaHorizon,
       },
       {
         prompt:
           'Развернись на 180°. На огромной картине сзади найди: собаку, кошку, музыкантов в центре, человека с песочными часами.',
         points: 20,
+        answerCrops: ['cana-dog', 'cana-cat', 'cana-musicians', 'cana-hourglass'],
       },
       {
         prompt:
@@ -164,6 +167,7 @@ export const stops: Stop[] = [
           '**Плот «Медузы».** Найди фигуру на самой вершине пирамиды, машущую тряпкой. Вопрос: они спасутся? Подсказка — посмотри на парус слева вверху, в какую сторону дует ветер, и где корабль на горизонте.',
         points: 25,
         answer: 'Ветер сносит их **от** корабля.',
+        answerCrops: ['medusa-apex', 'medusa-sail'],
       },
       {
         prompt:
@@ -175,11 +179,13 @@ export const stops: Stop[] = [
         prompt:
           '**Коронация.** Найди мать Наполеона — в центре, на балконе. Её там не было, она бойкотировала церемонию. Наполеон велел дорисовать.',
         points: 15,
+        answerCrops: ['coronation-letizia'],
       },
       {
         prompt:
           '**Свобода.** Найди мальчика с двумя пистолетами. Это прообраз Гавроша.',
         points: 10,
+        answerCrops: ['liberty-boy'],
       },
     ],
   },
@@ -210,11 +216,13 @@ export const stops: Stop[] = [
         prompt:
           'Обойди «Амура и Психею» полный круг и найди точку, с которой руки складываются в идеальный крест.',
         points: 15,
+        answerCrops: ['canova-cross'],
       },
       {
         prompt:
           'Найди у статуй Микеланджело места, где мрамор остался шершавым и необработанным. Он оставил их так специально.',
         points: 10,
+        answerCrops: ['michelangelo-rough'],
       },
     ],
   },
@@ -278,11 +286,13 @@ export const stops: Stop[] = [
         points: 20,
         answer:
           'Глаза собраны из горного хрусталя и меди, зрачок вставлен как линза. Технологии возрастом 4500 лет.',
+        answerCrops: ['scribe-eyes'],
       },
       {
         prompt:
           'На Большом Сфинксе найди картуши — овальные рамки с именами фараонов. Их несколько, от разных правителей. Каждый новый стирал имя предыдущего и вписывал своё.',
         points: 15,
+        answerCrops: ['sphinx-cartouche'],
       },
       {
         prompt: 'Повтори позу писца.',

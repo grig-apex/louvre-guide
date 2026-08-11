@@ -3,13 +3,16 @@
 
 export type Wing = 'denon' | 'sully' | 'richelieu';
 
-/** A cropped detail of a full image, rendered via CSS transform (Phase 3). */
+/** A cropped detail of a full image, rendered via CSS transform (no slicing —
+ *  one source file, many views). Coordinates tuned on the /crops page. */
 export type Crop = {
   id: string;
-  image: string; // same file as the full version
+  image: string; // same file as the full version, e.g. '/images/cana.webp'
   x: number; // 0..1, horizontal center of the crop
   y: number; // 0..1, vertical center of the crop
   zoom: number; // 2 = twice as close
+  w: number; // intrinsic width of the source webp (for aspect ratio)
+  h: number; // intrinsic height
   caption: string;
 };
 
@@ -35,7 +38,7 @@ export type QuestTask = {
   points: number; // 0 for un-scored photo challenges
   kind?: 'task' | 'photo' | 'fact'; // photo/fact are un-scored; fact = flavor note
   answer?: string; // revealed under a spoiler
-  answerCrop?: string; // id of a Crop revealed together with the answer (Phase 3)
+  answerCrops?: string[]; // Crop ids revealed together with the answer (Phase 3)
   horizonLines?: HorizonLines; // Mona Lisa: SVG lines revealed with the answer
 };
 
