@@ -81,9 +81,9 @@ export const stops: Stop[] = [
       },
       {
         prompt:
-          'Развернись на 180°. На огромной картине сзади найди: собаку, кошку, музыкантов в центре, человека с песочными часами.',
+          'Развернись на 180°. На огромной картине сзади найди: собаку, кошку, музыкантов в центре.',
         points: 20,
-        answerCrops: ['cana-dog', 'cana-cat', 'cana-musicians', 'cana-hourglass'],
+        answerCrops: ['cana-dog', 'cana-cat', 'cana-musicians'],
       },
       {
         prompt:
